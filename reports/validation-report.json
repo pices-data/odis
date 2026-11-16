@@ -1,56 +1,56 @@
 {
-  "generated_at": "2026-11-09T16:36:53+00:00",
+  "generated_at": "2026-11-16T15:56:50+00:00",
   "site_dir": "/home/runner/work/odis/odis/docs",
   "gate_definition": "all files parse as JSON and expand as JSON-LD with at least one triple; record @id equals the served URL; no sh:Violation from oih_search.ttl on a record, the catalogue or the organisation node",
-  "files_checked": 3958,
-  "records_checked": 3956,
-  "well_formed": 3958,
+  "files_checked": 28,
+  "records_checked": 26,
+  "well_formed": 28,
   "malformed": [],
   "id_mismatches": [],
-  "triples": 308122,
+  "triples": 1993,
   "types": {
-    "CreativeWork": 1923,
+    "CreativeWork": 9,
     "DataCatalog": 1,
-    "Dataset": 2033,
+    "Dataset": 17,
     "Organization": 1,
-    "Report": 1923
+    "Report": 9
   },
   "shapes": [
     {
       "shape": "oih_search.ttl",
       "conforms": false,
-      "results": 45163,
+      "results": 247,
       "by_severity": {
-        "Violation": 45163
+        "Violation": 247
       },
       "by_message": {
-        "Description missing": 15056,
-        "Graph requires ID": 15053,
-        "URL missing": 15054
+        "Description missing": 84,
+        "Graph requires ID": 81,
+        "URL missing": 82
       },
       "by_focus_kind": {
-        "embedded:CreativeWork": 11850,
-        "embedded:Organization": 17358,
-        "embedded:Person": 15951,
+        "embedded:CreativeWork": 75,
+        "embedded:Organization": 93,
+        "embedded:Person": 75,
         "other-iri:Organization": 2,
         "other-iri:Person": 2
       },
       "matrix": {
         "Violation": {
           "embedded:CreativeWork": {
-            "Description missing": 3950,
-            "Graph requires ID": 3950,
-            "URL missing": 3950
+            "Description missing": 25,
+            "Graph requires ID": 25,
+            "URL missing": 25
           },
           "embedded:Organization": {
-            "Description missing": 5786,
-            "Graph requires ID": 5786,
-            "URL missing": 5786
+            "Description missing": 31,
+            "Graph requires ID": 31,
+            "URL missing": 31
           },
           "embedded:Person": {
-            "Description missing": 5317,
-            "Graph requires ID": 5317,
-            "URL missing": 5317
+            "Description missing": 25,
+            "Graph requires ID": 25,
+            "URL missing": 25
           },
           "other-iri:Organization": {
             "Description missing": 1,
@@ -68,803 +68,213 @@
     {
       "shape": "oih_dataset.ttl",
       "conforms": false,
-      "results": 6098,
+      "results": 50,
       "by_severity": {
-        "Violation": 6098
+        "Violation": 50
       },
       "by_message": {
-        "Resource must have an identifier node": 6098
+        "Resource must have an identifier node": 50
       },
       "by_focus_kind": {
-        "record": 6098
+        "record": 50
       },
       "matrix": {
         "Violation": {
           "record": {
-            "Resource must have an identifier node": 6098
+            "Resource must have an identifier node": 50
           }
         }
       },
-      "record_level_violations": 6098,
-      "records_with_violations": 2033,
+      "record_level_violations": 50,
+      "records_with_violations": 17,
       "record_violation_details": [
         {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23505710.jsonld",
+          "focus": "https://w3id.org/pices/odis/records/zenodo-15046282.jsonld",
           "message": "Resource must have an identifier node",
           "path": "identifier"
         },
         {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23505710.jsonld",
+          "focus": "https://w3id.org/pices/odis/records/zenodo-15046282.jsonld",
           "message": "Resource must have an identifier node",
           "path": "identifier"
         },
         {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23505710.jsonld",
+          "focus": "https://w3id.org/pices/odis/records/zenodo-23519401.jsonld",
           "message": "Resource must have an identifier node",
           "path": "identifier"
         },
         {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23566815.jsonld",
+          "focus": "https://w3id.org/pices/odis/records/zenodo-23519401.jsonld",
           "message": "Resource must have an identifier node",
           "path": "identifier"
         },
         {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23566815.jsonld",
+          "focus": "https://w3id.org/pices/odis/records/zenodo-23519401.jsonld",
           "message": "Resource must have an identifier node",
           "path": "identifier"
         },
         {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23566815.jsonld",
+          "focus": "https://w3id.org/pices/odis/records/zenodo-23519631.jsonld",
           "message": "Resource must have an identifier node",
           "path": "identifier"
         },
         {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23516044.jsonld",
+          "focus": "https://w3id.org/pices/odis/records/zenodo-23519631.jsonld",
           "message": "Resource must have an identifier node",
           "path": "identifier"
         },
         {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23516044.jsonld",
+          "focus": "https://w3id.org/pices/odis/records/zenodo-23519631.jsonld",
           "message": "Resource must have an identifier node",
           "path": "identifier"
         },
         {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23516044.jsonld",
+          "focus": "https://w3id.org/pices/odis/records/zenodo-23513846.jsonld",
           "message": "Resource must have an identifier node",
           "path": "identifier"
         },
         {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23520434.jsonld",
+          "focus": "https://w3id.org/pices/odis/records/zenodo-23513846.jsonld",
           "message": "Resource must have an identifier node",
           "path": "identifier"
         },
         {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23520434.jsonld",
+          "focus": "https://w3id.org/pices/odis/records/zenodo-23513846.jsonld",
           "message": "Resource must have an identifier node",
           "path": "identifier"
         },
         {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23520434.jsonld",
+          "focus": "https://w3id.org/pices/odis/records/zenodo-23506627.jsonld",
           "message": "Resource must have an identifier node",
           "path": "identifier"
         },
         {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23570782.jsonld",
+          "focus": "https://w3id.org/pices/odis/records/zenodo-23506627.jsonld",
           "message": "Resource must have an identifier node",
           "path": "identifier"
         },
         {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23570782.jsonld",
+          "focus": "https://w3id.org/pices/odis/records/zenodo-23506627.jsonld",
           "message": "Resource must have an identifier node",
           "path": "identifier"
         },
         {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23570782.jsonld",
+          "focus": "https://w3id.org/pices/odis/records/zenodo-23570070.jsonld",
           "message": "Resource must have an identifier node",
           "path": "identifier"
         },
         {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23507633.jsonld",
+          "focus": "https://w3id.org/pices/odis/records/zenodo-23570070.jsonld",
           "message": "Resource must have an identifier node",
           "path": "identifier"
         },
         {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23507633.jsonld",
+          "focus": "https://w3id.org/pices/odis/records/zenodo-23570070.jsonld",
           "message": "Resource must have an identifier node",
           "path": "identifier"
         },
         {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23507633.jsonld",
+          "focus": "https://w3id.org/pices/odis/records/zenodo-23520314.jsonld",
           "message": "Resource must have an identifier node",
           "path": "identifier"
         },
         {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23520199.jsonld",
+          "focus": "https://w3id.org/pices/odis/records/zenodo-23520314.jsonld",
           "message": "Resource must have an identifier node",
           "path": "identifier"
         },
         {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23520199.jsonld",
+          "focus": "https://w3id.org/pices/odis/records/zenodo-23520314.jsonld",
           "message": "Resource must have an identifier node",
           "path": "identifier"
         },
         {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23520199.jsonld",
+          "focus": "https://w3id.org/pices/odis/records/zenodo-23515719.jsonld",
           "message": "Resource must have an identifier node",
           "path": "identifier"
         },
         {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23520659.jsonld",
+          "focus": "https://w3id.org/pices/odis/records/zenodo-23515719.jsonld",
           "message": "Resource must have an identifier node",
           "path": "identifier"
         },
         {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23520659.jsonld",
+          "focus": "https://w3id.org/pices/odis/records/zenodo-23515719.jsonld",
           "message": "Resource must have an identifier node",
           "path": "identifier"
         },
         {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23520659.jsonld",
+          "focus": "https://w3id.org/pices/odis/records/zenodo-23520231.jsonld",
           "message": "Resource must have an identifier node",
           "path": "identifier"
         },
         {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23513694.jsonld",
+          "focus": "https://w3id.org/pices/odis/records/zenodo-23520231.jsonld",
           "message": "Resource must have an identifier node",
           "path": "identifier"
         },
         {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23513694.jsonld",
+          "focus": "https://w3id.org/pices/odis/records/zenodo-23520231.jsonld",
           "message": "Resource must have an identifier node",
           "path": "identifier"
         },
         {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23513694.jsonld",
+          "focus": "https://w3id.org/pices/odis/records/zenodo-23514027.jsonld",
           "message": "Resource must have an identifier node",
           "path": "identifier"
         },
         {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23515828.jsonld",
+          "focus": "https://w3id.org/pices/odis/records/zenodo-23514027.jsonld",
           "message": "Resource must have an identifier node",
           "path": "identifier"
         },
         {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23515828.jsonld",
+          "focus": "https://w3id.org/pices/odis/records/zenodo-23514027.jsonld",
           "message": "Resource must have an identifier node",
           "path": "identifier"
         },
         {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23515828.jsonld",
+          "focus": "https://w3id.org/pices/odis/records/zenodo-23514487.jsonld",
           "message": "Resource must have an identifier node",
           "path": "identifier"
         },
         {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23513645.jsonld",
+          "focus": "https://w3id.org/pices/odis/records/zenodo-23514487.jsonld",
           "message": "Resource must have an identifier node",
           "path": "identifier"
         },
         {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23513645.jsonld",
+          "focus": "https://w3id.org/pices/odis/records/zenodo-23514487.jsonld",
           "message": "Resource must have an identifier node",
           "path": "identifier"
         },
         {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23513645.jsonld",
+          "focus": "https://w3id.org/pices/odis/records/zenodo-23515436.jsonld",
           "message": "Resource must have an identifier node",
           "path": "identifier"
         },
         {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23519336.jsonld",
+          "focus": "https://w3id.org/pices/odis/records/zenodo-23515436.jsonld",
           "message": "Resource must have an identifier node",
           "path": "identifier"
         },
         {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23519336.jsonld",
+          "focus": "https://w3id.org/pices/odis/records/zenodo-23515436.jsonld",
           "message": "Resource must have an identifier node",
           "path": "identifier"
         },
         {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23519336.jsonld",
+          "focus": "https://w3id.org/pices/odis/records/zenodo-23515580.jsonld",
           "message": "Resource must have an identifier node",
           "path": "identifier"
         },
         {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23517178.jsonld",
+          "focus": "https://w3id.org/pices/odis/records/zenodo-23515580.jsonld",
           "message": "Resource must have an identifier node",
           "path": "identifier"
         },
         {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23517178.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23517178.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23568395.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23568395.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23568395.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23520312.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23520312.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23520312.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23570939.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23570939.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23570939.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23628965.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23628965.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23628965.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23520632.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23520632.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23520632.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23508512.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23508512.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23508512.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23519111.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23519111.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23519111.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23509145.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23509145.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23509145.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23506947.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23506947.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23506947.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23507092.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23507092.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23507092.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23562522.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23562522.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23562522.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23508318.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23508318.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23508318.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23507419.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23507419.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23507419.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23519593.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23519593.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23519593.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23519366.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23519366.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23519366.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23516178.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23516178.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23516178.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23507413.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23507413.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23507413.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23513584.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23513584.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23513584.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23519358.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23519358.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23519358.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23514151.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23514151.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23514151.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23570830.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23570830.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23570830.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23519256.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23519256.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23519256.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23514149.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23514149.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23514149.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23514055.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23514055.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23514055.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23507421.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23507421.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23507421.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23568512.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23568512.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23568512.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23520210.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23520210.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23520210.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23514112.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23514112.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23514112.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23507717.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23507717.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23507717.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23508243.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23508243.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23508243.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23515517.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23515517.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23515517.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23515413.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23515413.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23515413.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23506616.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23506616.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23506616.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23505192.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23505192.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23505192.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23568481.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23568481.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23568481.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23513757.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23513757.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23513757.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23519996.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23519996.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23519996.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23507953.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23507953.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23507953.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23568294.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23568294.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23568294.jsonld",
+          "focus": "https://w3id.org/pices/odis/records/zenodo-23515580.jsonld",
           "message": "Resource must have an identifier node",
           "path": "identifier"
         },
@@ -884,207 +294,47 @@
           "path": "identifier"
         },
         {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23507852.jsonld",
+          "focus": "https://w3id.org/pices/odis/records/zenodo-23507490.jsonld",
           "message": "Resource must have an identifier node",
           "path": "identifier"
         },
         {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23507852.jsonld",
+          "focus": "https://w3id.org/pices/odis/records/zenodo-23507490.jsonld",
           "message": "Resource must have an identifier node",
           "path": "identifier"
         },
         {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23507852.jsonld",
+          "focus": "https://w3id.org/pices/odis/records/zenodo-23507490.jsonld",
           "message": "Resource must have an identifier node",
           "path": "identifier"
         },
         {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23508560.jsonld",
+          "focus": "https://w3id.org/pices/odis/records/zenodo-23569828.jsonld",
           "message": "Resource must have an identifier node",
           "path": "identifier"
         },
         {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23508560.jsonld",
+          "focus": "https://w3id.org/pices/odis/records/zenodo-23569828.jsonld",
           "message": "Resource must have an identifier node",
           "path": "identifier"
         },
         {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23508560.jsonld",
+          "focus": "https://w3id.org/pices/odis/records/zenodo-23569828.jsonld",
           "message": "Resource must have an identifier node",
           "path": "identifier"
         },
         {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23515668.jsonld",
+          "focus": "https://w3id.org/pices/odis/records/zenodo-23515705.jsonld",
           "message": "Resource must have an identifier node",
           "path": "identifier"
         },
         {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23515668.jsonld",
+          "focus": "https://w3id.org/pices/odis/records/zenodo-23515705.jsonld",
           "message": "Resource must have an identifier node",
           "path": "identifier"
         },
         {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23515668.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23568455.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23568455.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23568455.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23569537.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23569537.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23569537.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23505572.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23505572.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23505572.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23508542.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23508542.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23508542.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23520144.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23520144.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23520144.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23505482.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23505482.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23505482.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23509587.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23509587.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23509587.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23519643.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23519643.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23519643.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23568028.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23568028.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23568028.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23567034.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23567034.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23567034.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23566853.jsonld",
-          "message": "Resource must have an identifier node",
-          "path": "identifier"
-        },
-        {
-          "focus": "https://w3id.org/pices/odis/records/zenodo-23566853.jsonld",
+          "focus": "https://w3id.org/pices/odis/records/zenodo-23515705.jsonld",
           "message": "Resource must have an identifier node",
           "path": "identifier"
         }
@@ -1093,17 +343,17 @@
     {
       "shape": "oih_spatial0.ttl",
       "conforms": false,
-      "results": 104,
+      "results": 2,
       "by_severity": {
-        "Warning": 104
+        "Warning": 2
       },
       "by_message": {
         "A resource should include a geo property": 1,
-        "A resource should include spatial information": 103
+        "A resource should include spatial information": 1
       },
       "by_focus_kind": {
         "embedded:Place": 1,
-        "record": 103
+        "record": 1
       },
       "matrix": {
         "Warning": {
@@ -1111,7 +361,7 @@
             "A resource should include a geo property": 1
           },
           "record": {
-            "A resource should include spatial information": 103
+            "A resource should include spatial information": 1
           }
         }
       },
