@@ -1,0 +1,217 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "geosparql": "http://www.opengis.net/ont/geosparql#"
+  },
+  "@id": "https://w3id.org/pices/odis/records/zenodo-24258312.jsonld",
+  "@type": "Dataset",
+  "name": "North Pacific CPR data from 1997 to 2023",
+  "description": "CPR abundance counts and Phytoplankton Colour within the North Pacific from 1997 to 2023, one row per sample (about 10 nautical miles of tow) with sample midpoint time and position, chlorophyll index and taxa counts. The CPR is towed by volunteer ships at about 7 m depth; plankton is caught on 270 um silk and counted at the MBA laboratory in Plymouth following Richardson et al. (2006).\n\nRelated records in the same repository: North Pacific CPR microplastic data from 2004-2023 (10.17031/673e059896ab7); Estimates of individual masses of zooplankton taxa from the North Pacific Continuous Plankton Recorder Survey (10.17031/67470b5704d13); North Pacific and NWP potential HAB taxa (10.17031/6888e205d25f7); 2018 Marine Biological Association of the UK (MBA) North Pacific CPR Survey (10.17031/1624); North Pacific CPR data for PLET from 2001 to 2022 (10.17031/64a3efa3c86be); CPR Pacific areas gelatinous plankton (10.17031/65c2003e8e0bb); Monthly CPR data grouped in Northeast Pacific region (> 1000 m isobath) (10.17031/6399c4446a741); Monthly CPR data grouped in Northeast Pacific region (> 1000 m isobath): Amphipods Annelids Sergestidae Larvaceans Chaetognaths (10.17031/63f89068a4c2e).\n\nProduced or assembled with PICES MONITOR. Source: PICES CPR project pages.\n\nThis record is a PICES Data Catalogue entry. The data are held by The Archive for Marine Species and Habitats Data (DASSH), Marine Biological Association at https://doi.org/10.17031/673e0f7e21e11; nothing is deposited here except a README. The data keep the licence of that repository: CC BY-NC 4.0, as stated by the Marine Biological Association (DASSH). The CC BY 4.0 licence of this record applies to the README only.",
+  "url": "https://zenodo.org/records/24258313",
+  "sameAs": "https://doi.org/10.5281/zenodo.24258313",
+  "identifier": [
+    {
+      "@id": "https://doi.org/10.5281/zenodo.24258313",
+      "@type": "PropertyValue",
+      "name": "DOI",
+      "propertyID": "https://registry.identifiers.org/registry/doi",
+      "value": "10.5281/zenodo.24258313",
+      "url": "https://doi.org/10.5281/zenodo.24258313"
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.24258312",
+      "@type": "PropertyValue",
+      "name": "Concept DOI (resolves to the latest version)",
+      "propertyID": "https://registry.identifiers.org/registry/doi",
+      "value": "10.5281/zenodo.24258312",
+      "url": "https://doi.org/10.5281/zenodo.24258312"
+    }
+  ],
+  "keywords": [
+    "zooplankton",
+    "phytoplankton",
+    "Phytoplankton Colour Index",
+    "Continuous Plankton Recorder",
+    "North Pacific",
+    "PICES MONITOR",
+    "PICES Data Catalogue"
+  ],
+  "inLanguage": "en",
+  "creator": [
+    {
+      "@type": "Person",
+      "name": "Ostle, Clare",
+      "givenName": "Clare",
+      "familyName": "Ostle"
+    }
+  ],
+  "contributor": [
+    {
+      "@type": "Organization",
+      "name": "North Pacific Marine Science Organization",
+      "@id": "https://ror.org/0205jhq31"
+    },
+    {
+      "@type": "Organization",
+      "name": "The Archive for Marine Species and Habitats Data (DASSH), Marine Biological Association"
+    },
+    {
+      "@type": "Person",
+      "name": "Batten, Sonia",
+      "givenName": "Sonia",
+      "familyName": "Batten"
+    }
+  ],
+  "datePublished": "2024",
+  "dateModified": "2026-11-18T21:17:03.967589+00:00",
+  "publisher": {
+    "@id": "https://w3id.org/pices/odis/organization.jsonld",
+    "@type": "Organization",
+    "name": "North Pacific Marine Science Organization",
+    "alternateName": "PICES",
+    "url": "https://meetings.pices.int/",
+    "description": "Intergovernmental marine science organization for the northern North Pacific (Canada, China, Japan, Korea, Russia, USA); publisher and provider of the PICES Data Catalogue.",
+    "sameAs": "https://ror.org/0205jhq31"
+  },
+  "provider": {
+    "@id": "https://w3id.org/pices/odis/organization.jsonld",
+    "@type": "Organization",
+    "name": "North Pacific Marine Science Organization",
+    "alternateName": "PICES",
+    "url": "https://meetings.pices.int/",
+    "description": "Intergovernmental marine science organization for the northern North Pacific (Canada, China, Japan, Korea, Russia, USA); publisher and provider of the PICES Data Catalogue.",
+    "sameAs": "https://ror.org/0205jhq31"
+  },
+  "sdPublisher": {
+    "@id": "https://w3id.org/pices/odis/organization.jsonld",
+    "@type": "Organization",
+    "name": "North Pacific Marine Science Organization",
+    "alternateName": "PICES",
+    "url": "https://meetings.pices.int/",
+    "description": "Intergovernmental marine science organization for the northern North Pacific (Canada, China, Japan, Korea, Russia, USA); publisher and provider of the PICES Data Catalogue.",
+    "sameAs": "https://ror.org/0205jhq31"
+  },
+  "sdLicense": [
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://spdx.org/licenses/CC-BY-4.0"
+  ],
+  "includedInDataCatalog": {
+    "@id": "https://w3id.org/pices/odis/catalog.jsonld",
+    "@type": "DataCatalog",
+    "name": "PICES Data Catalogue",
+    "url": "https://zenodo.org/communities/pices/"
+  },
+  "temporalCoverage": "1997/2023",
+  "license": [
+    "https://creativecommons.org/licenses/by/4.0/legalcode",
+    "https://spdx.org/licenses/CC-BY-4.0"
+  ],
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "name": "README.txt",
+      "contentUrl": "https://zenodo.org/api/records/24258313/files/README.txt/content",
+      "encodingFormat": "text/plain",
+      "contentSize": "2111 bytes",
+      "provider": {
+        "@id": "https://zenodo.org/",
+        "@type": "Organization",
+        "name": "Zenodo",
+        "url": "https://zenodo.org/",
+        "description": "General-purpose open research repository operated by CERN and OpenAIRE. Zenodo hosts the PICES Data Catalogue as a community, stores the deposited files and mints the records' DOIs; DataCite lists Zenodo as the publisher of each record."
+      }
+    },
+    {
+      "@type": "DataDownload",
+      "contentUrl": "https://doi.org/10.17031/673e0f7e21e11",
+      "description": "Online resource that this record describes (from the related identifiers of the Zenodo record)."
+    },
+    {
+      "@type": "DataDownload",
+      "contentUrl": "https://doi.org/10.17031/673e059896ab7",
+      "description": "Online resource that this record describes (from the related identifiers of the Zenodo record)."
+    },
+    {
+      "@type": "DataDownload",
+      "contentUrl": "https://doi.org/10.17031/67470b5704d13",
+      "description": "Online resource that this record describes (from the related identifiers of the Zenodo record)."
+    },
+    {
+      "@type": "DataDownload",
+      "contentUrl": "https://doi.org/10.17031/6888e205d25f7",
+      "description": "Online resource that this record describes (from the related identifiers of the Zenodo record)."
+    },
+    {
+      "@type": "DataDownload",
+      "contentUrl": "https://doi.org/10.17031/1624",
+      "description": "Online resource that this record describes (from the related identifiers of the Zenodo record)."
+    },
+    {
+      "@type": "DataDownload",
+      "contentUrl": "https://doi.org/10.17031/64a3efa3c86be",
+      "description": "Online resource that this record describes (from the related identifiers of the Zenodo record)."
+    },
+    {
+      "@type": "DataDownload",
+      "contentUrl": "https://doi.org/10.17031/65c2003e8e0bb",
+      "description": "Online resource that this record describes (from the related identifiers of the Zenodo record)."
+    },
+    {
+      "@type": "DataDownload",
+      "contentUrl": "https://doi.org/10.17031/6399c4446a741",
+      "description": "Online resource that this record describes (from the related identifiers of the Zenodo record)."
+    },
+    {
+      "@type": "DataDownload",
+      "contentUrl": "https://doi.org/10.17031/63f89068a4c2e",
+      "description": "Online resource that this record describes (from the related identifiers of the Zenodo record)."
+    }
+  ],
+  "about": [
+    {
+      "@id": "https://doi.org/10.17031/673e0f7e21e11",
+      "url": "https://doi.org/10.17031/673e0f7e21e11",
+      "identifier": "doi:10.17031/673e0f7e21e11"
+    },
+    {
+      "@id": "https://doi.org/10.17031/673e059896ab7",
+      "url": "https://doi.org/10.17031/673e059896ab7",
+      "identifier": "doi:10.17031/673e059896ab7"
+    },
+    {
+      "@id": "https://doi.org/10.17031/67470b5704d13",
+      "url": "https://doi.org/10.17031/67470b5704d13",
+      "identifier": "doi:10.17031/67470b5704d13"
+    },
+    {
+      "@id": "https://doi.org/10.17031/6888e205d25f7",
+      "url": "https://doi.org/10.17031/6888e205d25f7",
+      "identifier": "doi:10.17031/6888e205d25f7"
+    },
+    {
+      "@id": "https://doi.org/10.17031/1624",
+      "url": "https://doi.org/10.17031/1624",
+      "identifier": "doi:10.17031/1624"
+    },
+    {
+      "@id": "https://doi.org/10.17031/64a3efa3c86be",
+      "url": "https://doi.org/10.17031/64a3efa3c86be",
+      "identifier": "doi:10.17031/64a3efa3c86be"
+    },
+    {
+      "@id": "https://doi.org/10.17031/65c2003e8e0bb",
+      "url": "https://doi.org/10.17031/65c2003e8e0bb",
+      "identifier": "doi:10.17031/65c2003e8e0bb"
+    },
+    {
+      "@id": "https://doi.org/10.17031/6399c4446a741",
+      "url": "https://doi.org/10.17031/6399c4446a741",
+      "identifier": "doi:10.17031/6399c4446a741"
+    },
+    {
+      "@id": "https://doi.org/10.17031/63f89068a4c2e",
+      "url": "https://doi.org/10.17031/63f89068a4c2e",
+      "identifier": "doi:10.17031/63f89068a4c2e"
+    }
+  ]
+}

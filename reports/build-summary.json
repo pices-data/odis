@@ -1,18 +1,17 @@
 {
-  "built": 26,
-  "datasets": 17,
-  "creative_works": 9,
+  "built": 2,
+  "datasets": 2,
+  "creative_works": 0,
   "skipped": 0,
   "skip_reasons": {},
   "notes": {
-    "date-line split: several parts kept as one Place": 3,
-    "no collected dates": 4,
-    "no location": 1,
+    "no collected dates": 1,
+    "no location": 2,
     "relation issupplementto mapped to citation": 3
   },
-  "removed_stale_files": 3930,
-  "snapshot_fetched_at": "2026-11-16T15:56:49+00:00",
-  "built_at": "2026-11-16T15:56:49+00:00",
+  "removed_stale_files": 25,
+  "snapshot_fetched_at": "2026-11-23T18:20:07+00:00",
+  "built_at": "2026-11-23T18:20:07+00:00",
   "base_url": "https://w3id.org/pices/odis/",
   "site_dir": "/home/runner/work/odis/odis/docs"
 }
