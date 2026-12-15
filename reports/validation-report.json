@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T19:46:48+00:00",
+  "generated_at": "2026-12-15T01:58:33+00:00",
   "site_dir": "/home/runner/work/odis/odis/docs",
   "gate_definition": "all files parse as JSON and expand as JSON-LD with at least one triple; record @id equals the served URL; no sh:Violation from oih_search.ttl on a record, the catalogue or the organisation node",
   "files_checked": 4,
